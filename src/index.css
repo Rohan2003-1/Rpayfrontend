@@ -1,0 +1,71 @@
+/* purple theme colors */
+:root {
+  --purple: #7c3aed;
+  --purple-dark: #5b21b6;
+  --purple-light: #ede9fe;
+  --purple-border: #c4b5fd;
+}
+
+body {
+  background-color: #f5f3ff;
+}
+
+/* navbar */
+.navbar-purple {
+  background-color: var(--purple);
+  padding: 12px 0;
+}
+
+/* balance card */
+.balance-card {
+  background: var(--purple);
+  border-radius: 12px;
+  padding: 28px;
+  color: white;
+}
+
+/* buttons */
+.btn-purple {
+  background-color: var(--purple);
+  color: white;
+  border: none;
+  font-weight: 600;
+}
+
+.btn-purple:hover {
+  background-color: var(--purple-dark);
+  color: white;
+}
+
+.btn-outline-purple {
+  background-color: transparent;
+  color: var(--purple);
+  border: 2px solid var(--purple);
+  font-weight: 600;
+}
+
+.btn-outline-purple:hover {
+  background-color: var(--purple);
+  color: white;
+}
+
+/* nav tabs active */
+.nav-link.active {
+  color: var(--purple) !important;
+  border-bottom: 2px solid var(--purple) !important;
+  font-weight: 600;
+}
+
+.nav-link {
+  color: #6b7280;
+}
+
+/* inputs focus purple */
+.form-control:focus {
+  border-color: var(--purple) !important;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15) !important;
+}
+
+/* amount colors */
+.amount-green { color: #16a34a; font-weight: 600; }
+.amount-red   { color: #dc2626; font-weight: 600; }
